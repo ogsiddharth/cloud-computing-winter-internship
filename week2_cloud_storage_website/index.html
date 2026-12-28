@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A beginner-friendly introduction to cloud object storage and static website hosting." />
+  <title>Cloud Storage & Hosting | Week 2</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Cloud Basics home"><span class="brand-mark">☁</span> Cloud Basics</a>
+    <nav aria-label="Main navigation">
+      <a href="#storage">Object Storage</a>
+      <a href="#compare">Comparison</a>
+      <a href="#hosting">Hosting</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">WEEK 2 • CLOUD COMPUTING INTERNSHIP</p>
+        <h1>Store files. <span>Share anywhere.</span></h1>
+        <p class="hero-copy">Cloud storage keeps files on remote infrastructure and makes them available over a network. This demo explains object storage and how a simple website can be published online.</p>
+        <a class="primary-button" href="#storage">Explore the basics <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="cloud-art" aria-hidden="true">
+        <div class="cloud-shape">☁</div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="mini-card card-one">📄 <span>documents</span></div>
+        <div class="mini-card card-two">🖼️ <span>images</span></div>
+        <div class="mini-card card-three">🎬 <span>videos</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="storage">
+      <div class="section-heading">
+        <p class="eyebrow">01 / UNDERSTAND</p>
+        <h2>What is object storage?</h2>
+        <p>Object storage saves data as individual objects. Each object contains the file data, descriptive metadata and a unique identifier. Objects are kept in a flat storage space called a bucket.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="icon">📦</div><h3>Objects</h3><p>Each uploaded file is stored as an object with its own identifier and metadata.</p></article>
+        <article class="feature-card"><div class="icon">🪣</div><h3>Buckets</h3><p>A bucket is a container that holds objects and helps organise access to them.</p></article>
+        <article class="feature-card"><div class="icon">🌐</div><h3>Remote access</h3><p>Applications and users can access stored objects over a network using supported tools or APIs.</p></article>
+      </div>
+    </section>
+
+    <section class="section comparison" id="compare">
+      <div class="section-heading">
+        <p class="eyebrow">02 / COMPARE</p>
+        <h2>Object storage vs. a hard disk</h2>
+        <p>Both store digital information, but they are designed for different access patterns.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Point</th><th>Object storage</th><th>Hard disk (HDD)</th></tr></thead>
+          <tbody>
+            <tr><td>Location</td><td>Remote provider infrastructure</td><td>Physical drive connected to a computer</td></tr>
+            <tr><td>Data structure</td><td>Objects with metadata and unique IDs</td><td>Blocks organised through a file system</td></tr>
+            <tr><td>Access</td><td>Usually through a network and API</td><td>Usually through the local operating system</td></tr>
+            <tr><td>Capacity growth</td><td>Can scale by adding storage to the service</td><td>Limited by the drive's capacity unless replaced or expanded</td></tr>
+            <tr><td>Common uses</td><td>Images, videos, backups and archives</td><td>Local files, applications and computer storage</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section hosting" id="hosting">
+      <div class="hosting-panel">
+        <div>
+          <p class="eyebrow">03 / PUBLISH</p>
+          <h2>A website can be hosted in the cloud</h2>
+          <p>This one-page demonstration is a static website made with HTML and CSS. A hosting platform stores the website files and serves them to visitors through the internet.</p>
+          <p class="small-note">This site was prepared as a learning example for the Cloud Computing Week 2 task.</p>
+        </div>
+        <div class="hosting-steps">
+          <div><b>1</b><span>Create the website files</span></div>
+          <div><b>2</b><span>Upload the project folder to a hosting platform</span></div>
+          <div><b>3</b><span>Open the generated live website link</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Cloud Basics · Week 2 Learning Project</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>

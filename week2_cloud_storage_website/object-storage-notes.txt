@@ -1,0 +1,9 @@
+OBJECT STORAGE - QUICK NOTES
+
+Object storage stores data as separate objects. An object contains the original file data, metadata (descriptive information such as file type, size or date) and a unique identifier. Objects are stored in containers commonly called buckets and are accessed through a network or APIs.
+
+A hard disk is a physical storage device connected to or installed in a computer. The operating system normally organises its contents using a file system. A hard disk is useful for local storage and direct computer access, while object storage is designed for remote access, large collections of unstructured data and flexible scaling.
+
+Example object storage service: Amazon S3.
+
+Source: https://aws.amazon.com/what-is/object-storage/
